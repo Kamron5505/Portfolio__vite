@@ -1,0 +1,216 @@
+.hero {
+    padding: 140px 0;
+    text-align: center;
+}
+
+.hero__title {
+    font-weight: 700;
+    font-size: 60px;
+    color: #111827;
+    margin-bottom: 15px;
+}
+
+.hero__desc {
+    margin-bottom: 50px;
+}
+
+.hero__subtitle {
+    font-size: 22px;
+    color: #4b5563;
+    margin-bottom: 37px;
+}
+
+.hero__link {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+}
+
+/* ---------- PRIMARY ---------- */
+.primary__link {
+    display: inline-block;
+    width: 140px;
+    padding: 17px 0;
+    font-size: 15px;
+    color: #fff;
+    background: #2563eb;
+    border-radius: 8px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.primary__link:hover {
+    background: #1d4ed8;
+}
+
+.primary__link:active {
+    transform: scale(0.96);
+}
+
+.primary__link:focus {
+    outline: 2px solid #93c5fd;
+    outline-offset: 3px;
+}
+
+/* ---------- SECONDARY ---------- */
+.secondary__link {
+    display: inline-block;
+    width: 155px;
+    padding: 17px 0;
+    font-size: 15px;
+    color: #2563eb;
+    border: 1px solid #2563eb;
+    border-radius: 8px;
+    background: transparent;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.secondary__link:hover {
+    background: rgba(37, 99, 235, 0.08);
+    /* лёгкая подсветка */
+    color: #1d4ed8;
+    border-color: #2563eb;
+    box-shadow: 0 3px 8px rgba(37, 99, 235, 0.25);
+    transform: translateY(-2px);
+}
+
+.secondary__link:active {
+    transform: scale(0.96);
+}
+
+.secondary__link:focus {
+    outline: 2px solid #93c5fd;
+    outline-offset: 3px;
+}
+
+/* ---------- ICONS ---------- */
+.hero__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.icon {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+/* Hover */
+.icon:hover {
+    transform: scale(1.15) rotate(5deg);
+}
+
+/* ---------- DARK MODE ---------- */
+body.dark .hero__title {
+    color: #f3f4f6;
+}
+
+body.dark .hero__subtitle {
+    color: #9ca3af;
+}
+
+/* Primary в дарке */
+body.dark .primary__link {
+    background: #3b82f6;
+    color: #fff;
+}
+
+body.dark .primary__link:hover {
+    background: #2563eb;
+}
+
+/* Secondary в дарке */
+body.dark .secondary__link {
+    color: #d1d5db;
+    /* светло-серый */
+    border-color: #4b5563;
+    background: rgba(255, 255, 255, 0.05);
+    /* матовый фон */
+}
+
+body.dark .secondary__link:hover {
+    background: rgba(255, 255, 255, 0.12);
+    color: #f9fafb;
+    border-color: #6b7280;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    transform: translateY(-2px);
+}
+
+.icon--dark {
+    display: none;
+}
+
+.icon--light {
+    display: inline-block;
+}
+
+body.dark .icon--light {
+    display: none;
+}
+
+body.dark .icon--dark {
+    display: inline-block;
+    color: #f3f4f6;
+}
+
+body.dark .icon--dark:hover {
+    color: #3b82f6;
+}
+
+/* ---------- ADAPTIVE ---------- */
+
+/* Планшеты */
+@media (max-width: 992px) {
+    .hero {
+        padding: 100px 0;
+    }
+
+    .hero__title {
+        font-size: 42px;
+    }
+
+    .hero__subtitle {
+        font-size: 18px;
+    }
+
+    .hero__icon {
+        gap: 25px;
+    }
+}
+
+/* Телефоны */
+@media (max-width: 576px) {
+    .hero {
+        padding: 70px 0;
+    }
+
+    .hero__title {
+        font-size: 32px;
+    }
+
+    .hero__subtitle {
+        font-size: 16px;
+    }
+
+    .hero__link {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .primary__link,
+    .secondary__link {
+        width: 100%;
+        max-width: 250px;
+    }
+
+    .hero__icon {
+        gap: 20px;
+    }
+}

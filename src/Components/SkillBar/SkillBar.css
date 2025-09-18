@@ -1,0 +1,64 @@
+.skills {
+    padding: 100px 0;
+    text-align: center;
+}
+
+
+
+/* Сетка для прогресс-бара */
+.skills__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 40px;
+}
+
+/* Каждый скилл */
+.skills__item {
+    text-align: left;
+}
+
+.skills__label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #6b7280;
+    margin-bottom: 10px;
+}
+
+.skills__bar {
+    width: 100%;
+    height: 8px;
+    background: #e5e7eb;
+    /* светлый фон */
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.skills__progress {
+    height: 100%;
+    background: #2563eb;
+    border-radius: 6px;
+    transition: width 1s ease;
+}
+
+/* ---------- DARK MODE ---------- */
+body.dark .skills__title,
+body.dark .skills__label {
+    color: #f3f4f6;
+}
+
+body.dark .skills__bar {
+    background: #374151;
+    /* тёмный фон */
+}
+
+body.dark .skills__progress {
+    background: #3b82f6;
+}
+
+/* ---------- ADAPTIVE ---------- */
+@media (max-width: 992px) {
+    .skills__grid {
+        grid-template-columns: 1fr;
+    }
+}

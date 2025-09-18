@@ -1,0 +1,147 @@
+.about {
+    padding: 100px 0;
+}
+
+/* ---------- TITLE ---------- */
+
+
+/* ---------- INNER ---------- */
+.about__inner {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.about__img {
+    width: 424px;
+    height: 424px;
+    border-radius: 16px;
+    object-fit: cover;
+}
+
+.about__content {
+    max-width: 424px;
+}
+
+.about__text {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.about__desc {
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+/* ---------- STATS ---------- */
+/* ---------- STATS ---------- */
+.about__stats {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.about__stat {
+    text-align: center;
+    width: 200px;
+    padding: 22px 0;
+    border-radius: 12px;
+    background: #ffffff;
+    /* более белый */
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    /* чётче тень */
+    cursor: pointer;
+    border: 1px solid #e5e7eb;
+    /* добавил рамку для контраста */
+}
+
+.about__stat:hover {
+    transform: translateY(-6px);
+    background: #f0f7ff;
+    /* приятный голубоватый фон */
+    border-color: #bfdbfe;
+    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.25);
+}
+
+.about__stat-number {
+    font-weight: 700;
+    font-size: 28px;
+    color: #2563eb;
+    margin-bottom: 6px;
+}
+
+.about__stat-text {
+    font-size: 15px;
+    color: #374151;
+}
+
+/* ---------- DARK MODE ---------- */
+body.dark .about__stat {
+    background: #1f2937;
+    border: 1px solid #374151;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+body.dark .about__stat:hover {
+    background: #2d3748;
+    border-color: #3b82f6;
+    box-shadow: 0 6px 16px rgba(59, 130, 246, 0.4);
+}
+
+body.dark .about__stat-number {
+    color: #3b82f6;
+}
+
+body.dark .about__stat-text {
+    color: #d1d5db;
+}
+
+
+/* ---------- ADAPTIVE ---------- */
+@media (max-width: 992px) {
+    .about__inner {
+        gap: 40px;
+    }
+
+    .about__img {
+        width: 370px;
+        height: 370px;
+    }
+
+    .about__content {
+        max-width: 100%;
+    }
+
+    .about__stats {
+        gap: 15px;
+    }
+
+    .about__stat {
+        width: 45%;
+    }
+}
+
+@media (max-width: 576px) {
+    .about__inner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about__img {
+        width: 320px;
+        height: 320px;
+    }
+
+    .about__stats {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .about__stat {
+        width: 100%;
+    }
+}
