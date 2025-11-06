@@ -1,0 +1,49 @@
+{
+    "logo": "Logo",
+    "name": "Kamron Fazilov",
+    "nav": {
+        "home": "Home",
+        "about": "About",
+        "skills": "Skills",
+        "portfolio": "Portfolio",
+        "contact": "Contact"
+    },
+    "theme": "Dark",
+    "profession": "Front-end Developer",
+    "heroText": "Creating modern web applications using React, JavaScript and other cutting-edge technologies",
+    "viewWork": "View Work",
+    "getInTouch": "Get in Touch",
+    "aboutMe": {
+        "title": "About Me",
+        "text": "Hi! My name is Kamron, I’m a passionate front-end developer and student from Tashkent. I specialize in building modern and adaptive websites using HTML, CSS, JavaScript, Tailwind, and React."
+    },
+    "experience": "Years Experience",
+    "projects": "Projects Completed",
+    "skills": {
+        "html": "HTML",
+        "css": "CSS",
+        "js": "JavaScript",
+        "react": "React",
+        "swiper": "Swiper",
+        "chart": "Chart.js",
+        "tailwind": "Tailwind CSS",
+        "aos": "Aos.js"
+    },
+    "portfolio": {
+        "starbucks": "Responsive Starbucks landing page built with HTML, CSS featuring modern design and smooth animations.",
+        "trafalgar": "Healthcare website built with HTML, CSS, and AOS. Features services, consultations, pharmacies, emergency care, and tracking",
+        "burger": "Adaptive burger landing page built with HTML and CSS. Includes modern layout, responsive design and smooth hover effects.",
+        "bicycle": "Modern electric bicycle landing page built with HTML and CSS. Features clean design, responsive layout and smooth hover effects.",
+        "nft": "NFT Marketplace website built with HTML and CSS. Includes clean layout, smooth animations and stylish hover effects.",
+        "velocity": "Adaptive Velocity landing page built with HTML and CSS. Includes modern responsive design, smooth hover effects and clean layout."
+    },
+    "contact": {
+        "title": "Get in Touch",
+        "email": "Email",
+        "phone": "Phone",
+        "location": "Location",
+        "name": "Your Name",
+        "message": "Your Message",
+        "send": "Send Message"
+    }
+}

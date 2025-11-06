@@ -32,8 +32,8 @@
 /* ---------- PRIMARY ---------- */
 .primary__link {
     display: inline-block;
-    width: 140px;
     padding: 17px 0;
+    padding: 12px 32px;
     font-size: 15px;
     color: #fff;
     background: #2563eb;

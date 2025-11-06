@@ -1,22 +1,25 @@
 import React from 'react';
 import './SkillBar.css';
-
-const skills = [
-    { name: 'HTML', level: 90 },
-    { name: 'CSS', level: 85 },
-    { name: 'JavaScript', level: 80 },
-    { name: 'React ', level: 60 },
-    { name: 'Swiper', level: 85 },
-    { name: 'Chart js', level: 85 },
-    { name: 'Tailwind CSS', level: 90 },
-    { name: 'Aos.js', level: 80 },
-];
+import { useTranslation } from 'react-i18next';
 
 const SkillBar = () => {
+    const { t } = useTranslation();
+
+    const skills = [
+        { name: t('skills.html'), level: 90 },
+        { name: t('skills.css'), level: 85 },
+        { name: t('skills.js'), level: 80 },
+        { name: t('skills.react'), level: 60 },
+        { name: t('skills.swiper'), level: 85 },
+        { name: t('skills.chart'), level: 85 },
+        { name: t('skills.tailwind'), level: 90 },
+        { name: t('skills.aos'), level: 80 },
+    ];
+
     return (
         <section id='skill' className="skills">
             <div className="container">
-                <h2 className="skills__title title">Skills</h2>
+                <h2 className="skills__title title">{t('nav.skills')}</h2>
                 <div className="skills__grid">
                     {skills.map((skill) => (
                         <div className="skills__item" key={skill.name}>

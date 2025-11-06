@@ -1,10 +1,13 @@
 import React, { useState } from "react";
 import "./Contact.css";
+import { useTranslation } from "react-i18next";
 import emailIcon from "../../assets/contact.svg";
 import phoneIcon from "../../assets/phone.svg";
 import locationIcon from "../../assets/location.svg";
 
 const Contact = () => {
+    const { t } = useTranslation();
+
     const [form, setForm] = useState({ name: "", email: "", message: "" });
     const [status, setStatus] = useState("");
 
@@ -14,7 +17,7 @@ const Contact = () => {
 
     const handleSubmit = async (e) => {
         e.preventDefault();
-        setStatus("Sending...");
+        setStatus(t("contact.sending"));
 
         try {
             const res = await fetch("http://localhost:5000/send-message", {
@@ -30,24 +33,24 @@ const Contact = () => {
 
             const json = await res.json();
             if (json.success) {
-                setStatus("✅ Message sent!");
+                setStatus(t("contact.success"));
                 setForm({ name: "", email: "", message: "" });
             } else {
-                setStatus("❌ Error: " + (json.error || "Unknown"));
+                setStatus(t("contact.error") + (json.error || t("contact.unknown")));
             }
         } catch (err) {
-            setStatus("❌ Connection error: " + err.message);
+            setStatus(t("contact.connectionError") + err.message);
         }
     };
 
     return (
         <section id="contact" className="contact">
             <div className="contact__container container">
-                <h2 className="contact__title title">Contact</h2>
+                <h2 className="contact__title title">{t("contact.title")}</h2>
                 <div className="contact__row">
                     {/* Левая часть (контакты) */}
                     <div className="contact__info">
-                        <h3 className="contact__subtitle">Get in Touch</h3>
+                        <h3 className="contact__subtitle">{t("contact.subtitle")}</h3>
                         <a href="mailto:kama58077@gmail.com" className="contact__link">
                             <img src={emailIcon} alt="Email" className="contact__icon" />
                             kama58077@gmail.com
@@ -58,46 +61,46 @@ const Contact = () => {
                         </a>
                         <a href="#" className="contact__link">
                             <img src={locationIcon} alt="Location" className="contact__icon" />
-                            Toshkent, O'zbekiston
+                            {t("contact.location")}
                         </a>
                     </div>
 
                     {/* Правая часть (форма) */}
                     <form className="contact__form" onSubmit={handleSubmit}>
-                        <label className="contact__label" htmlFor="name">Name</label>
+                        <label className="contact__label" htmlFor="name">{t("contact.name")}</label>
                         <input
                             type="text"
                             id="name"
                             className="contact__input"
-                            placeholder="Your Name"
+                            placeholder={t("contact.namePlaceholder")}
                             value={form.name}
                             onChange={handleChange}
                             required
                         />
 
-                        <label className="contact__label" htmlFor="email">Email</label>
+                        <label className="contact__label" htmlFor="email">{t("contact.email")}</label>
                         <input
                             type="email"
                             id="email"
                             className="contact__input"
-                            placeholder="Your Email"
+                            placeholder={t("contact.emailPlaceholder")}
                             value={form.email}
                             onChange={handleChange}
                             required
                         />
 
-                        <label className="contact__label" htmlFor="message">Message</label>
+                        <label className="contact__label" htmlFor="message">{t("contact.message")}</label>
                         <textarea
                             id="message"
                             className="contact__input contact__input--textarea"
-                            placeholder="Your Message"
+                            placeholder={t("contact.messagePlaceholder")}
                             value={form.message}
                             onChange={handleChange}
                             required
                         ></textarea>
 
                         <button type="submit" className="contact__button">
-                            Send Message
+                            {t("contact.send")}
                         </button>
                         {status && <p className="contact__status">{status}</p>}
                     </form>

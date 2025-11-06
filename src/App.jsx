@@ -1,21 +1,23 @@
 import React from 'react';
-import Header from './Components/Header/Header';
-import Hero from './Components/Hero/Hero';
-import About from './Components/About/About';
-import SkillBar from './Components/SkillBar/SkillBar';
-import { Portfolio } from './Components/Portfolio/Portfolio';
-import Contact from './Components/Contact/Contact';
+import { LanguageProvider } from './context/LanguageContext';
+import "./i18n";
+import Header from './components/Header/Header';
+import Hero from './components/Hero/Hero';
+import About from './components/About/About';
+import SkillBar from './components/SkillBar/SkillBar';
+import { Portfolio } from './components/Portfolio/Portfolio';
+import Contact from './components/Contact/Contact';
 
 const App = () => {
   return (
-    <>
+    <LanguageProvider>
       <Header />
       <Hero />
-      <About/>
-      <SkillBar/>
-      <Portfolio/>
-      <Contact/>
-    </>
+      <About />
+      <SkillBar />
+      <Portfolio />
+      <Contact />
+    </LanguageProvider>
   );
 };
 

@@ -1,0 +1,52 @@
+{
+    "logo": "Logo",
+    "name": "Kamron Fazilov",
+    "nav": {
+        "home": "Bosh sahifa",
+        "about": "Men haqimda",
+        "skills": "Ko‘nikmalar",
+        "portfolio": "Portfolio",
+        "contact": "Aloqa"
+    },
+    "theme": "Tungi rejim",
+    "profession": "Front-end Dasturchi",
+    "heroText": "React, JavaScript va boshqa zamonaviy texnologiyalar yordamida zamonaviy veb-ilovalar yaratish",
+    "viewWork": "Ishlarni ko‘rish",
+    "getInTouch": "Aloqaga chiqish",
+    "aboutMe": {
+        "title": "Men haqimda",
+        "text": "Salom! Mening ismim Kamron, men Toshkentdan bo‘lgan front-end dasturchiman. Men HTML, CSS, JavaScript, Tailwind va React yordamida zamonaviy va moslashuvchan saytlar yaratishga ixtisoslashganman."
+    },
+    "experience": "Yillik tajriba",
+    "projects": "Tugallangan loyihalar",
+    "skills": {
+        "html": "HTML",
+        "css": "CSS",
+        "js": "JavaScript",
+        "react": "React",
+        "swiper": "Swiper",
+        "chart": "Chart.js",
+        "tailwind": "Tailwind CSS",
+        "aos": "Aos.js"
+    },
+    "portfolio": {
+        "starbucks": "HTML va CSS yordamida yaratilgan moslashuvchan Starbucks landing sahifasi. Zamonaviy dizayn va silliq animatsiyalar.",
+        "trafalgar": "HTML, CSS va AOS yordamida yaratilgan sog‘liqni saqlash sayti. Xizmatlar, maslahatlar, dorixonalar, tez yordam va kuzatuv xususiyatlarini o‘z ichiga oladi.",
+        "burger": "HTML va CSS yordamida yaratilgan moslashuvchan burger landing sahifasi. Zamonaviy maket, moslashuvchan dizayn va silliq hover effektlari.",
+        "bicycle": "HTML va CSS yordamida yaratilgan zamonaviy elektr velosiped landing sahifasi. Toza dizayn, moslashuvchan tuzilma va silliq hover effektlari.",
+        "nft": "HTML va CSS yordamida yaratilgan NFT Marketplace sayti. Toza tuzilma, silliq animatsiyalar va uslubiy hover effektlari.",
+        "velocity": "HTML va CSS yordamida yaratilgan moslashuvchan Velocity landing sahifasi. Zamonaviy dizayn, moslashuvchanlik, silliq hover effektlari va toza tuzilma."
+    },
+    "contact": {
+        "title": "Aloqaga chiqish",
+        "email": "Email",
+        "phone": "Telefon",
+        "location": "Joylashuv",
+        "name": "Ismingiz",
+        "message": "Xabaringiz",
+        "send": "Xabar yuborish",
+        "namePlaceholder": "Ismingiz",
+        "emailPlaceholder": "Emailingiz",
+        "messagePlaceholder": "Xabaringiz"
+    }
+}
